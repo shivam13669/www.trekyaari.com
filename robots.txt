@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /policies
+Disallow: /privacy
+Disallow: /terms
+Disallow: *?month=
+Disallow: /booking/
+Disallow: /dashboard/
+
+
+# Sitemaps
+Sitemap: https://www.trekyaari.com/sitemap.xml
